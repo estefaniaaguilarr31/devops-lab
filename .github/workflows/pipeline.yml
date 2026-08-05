@@ -15,4 +15,4 @@ jobs:
 
       - run: echo "Pipeline complete"
 
-      - run: invaldcommand
+      - run: echo "Deploying application..."
